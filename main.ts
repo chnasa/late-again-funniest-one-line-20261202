@@ -2,11 +2,11 @@
 // The kit's RULES.txt defines the deliverable: the program writes one text
 // to /output/entry.txt, and the judge compares entries two at a time.
 // This program writes the entry text below, exactly as drafted, and nothing else.
-// Entry: 102 characters, inside the kit gate of 1-159 characters, one line.
+// Entry: 104 characters, inside the kit gate of 1-159 characters, one line.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "A swan claimed the pavement outside my flat and charged anyone who tried to pass, including me, twice.";
+  "A swan claimed the pavement outside my flat and lunged at anyone who tried to pass, including me, twice.";
 
 // The grader mounts its output dir at /output and names it in
 // MAKEFUN_OUTPUT_DIR (the harness's own pattern); default to /output outside it.
